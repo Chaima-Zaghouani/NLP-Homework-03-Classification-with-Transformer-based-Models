@@ -1,7 +1,9 @@
 # NLP-Homework-03-Classification-with-Transformer-based-Models
 
 **Course:** NLP — Winter 2026
+
 **Dataset:** [dair-ai/emotion](https://huggingface.co/datasets/dair-ai/emotion) (HuggingFace)
+
 **Task:** Emotion classification (classify short English texts into one of 6 emotions: sadness, joy, love, anger, fear, surprise)
 
 ---
