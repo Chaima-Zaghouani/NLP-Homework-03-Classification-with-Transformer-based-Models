@@ -26,7 +26,19 @@ This project compares different approaches to text classification:
 │   ├── HW03_Classification.ipynb     ← main Colab notebook (all steps)
 │   └── README.md                      ← how to run the code
 ├── Results/
-│   └── final_results_chart.png       ← bar chart comparing all models
+   ├── Figures/
+   │     └── final_results_chart.png   ← bar chart comparing all models
+   ├── Predictions/
+   │     ├── bow_logreg.json
+   │     ├── bow_naivebayes.json
+   │     └── distilbert_lora.json
+   |     └── groq_zeroshot.json
+   |     └── majority_baseline.json
+   |     └── ollama_zeroshot_local.json
+   |     └── random_baseline.json
+   |     └── roberta_lora.json
+   └── Metrics/
+         └── evaluation_summary.csv      
 └── Dataset/
     ├── dataset_info.txt               ← dataset description and split sizes
     └── train_test_split.txt           ← class distribution in train and test
