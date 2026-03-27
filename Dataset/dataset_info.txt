@@ -1,0 +1,29 @@
+Dataset: dair-ai/emotion
+Source: https://huggingface.co/datasets/dair-ai/emotion
+
+Task:
+  Given a short English text (usually one sentence), classify the emotion it expresses.
+  This is a multi-class classification problem with 6 possible labels.
+
+Labels:
+  0 = sadness
+  1 = joy
+  2 = love
+  3 = anger
+  4 = fear
+  5 = surprise
+
+Splits:
+  Train      : 16,000 examples
+  Validation : 2,000 examples
+  Test       : 2,000 examples
+
+Example inputs:
+  "i didnt feel humiliated"          → sadness
+  "i feel so happy today"            → joy
+  "i am feeling grouchy"             → anger
+  "i feel as confused about life as a teenager"  → fear
+
+How to load:
+  from datasets import load_dataset
+  dataset = load_dataset("dair-ai/emotion")
