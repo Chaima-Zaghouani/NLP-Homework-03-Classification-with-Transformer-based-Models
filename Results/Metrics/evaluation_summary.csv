@@ -1,0 +1,7 @@
+rank,model,accuracy,macro_f1
+1,RoBERTa + LoRA (fine-tuned),0.915,0.869
+2,DistilBERT + LoRA (fine-tuned),0.91,0.857
+3,TF-IDF + Logistic Regression,0.831,0.726
+4,Groq Llama-3.1-8B (zero-shot),0.566,0.47
+5,Random baseline,0.161,0.143
+6,Majority baseline,0.348,0.086
