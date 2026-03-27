@@ -1,0 +1,15 @@
+
+==============================================================
+   FINAL RESULTS TABLE — Emotion Classification
+   Dataset: dair-ai/emotion  |  Test set: 2,000 examples
+==============================================================
+                                Rank  Accuracy  Macro F1
+Fine-tuned: RoBERTa + LoRA         1    0.9150    0.8689
+Fine-tuned: DistilBERT + LoRA      2    0.9095    0.8570
+BOW: TF-IDF + LogReg               3    0.8305    0.7255
+Zero-shot: Groq (Llama-3.1-8B)     4    0.5660    0.4702
+Random Baseline                    5    0.1610    0.1427
+Majority Baseline                  6    0.3475    0.0860
+==============================================================
+
+Metrics: Accuracy and Macro-averaged F1 on the test set.
