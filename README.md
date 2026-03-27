@@ -50,7 +50,7 @@ This project compares different approaches to text classification:
 
 ## Model Comparison (Macro F1)
 
-![Model Comparison](Results/final_results_chart.png)
+![Model Comparison](Results/Figures/final_results_chart.png)
 
 *Figure: Comparison of all models using Macro F1 score.*
 
