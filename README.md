@@ -46,6 +46,18 @@ This project compares different approaches to text classification:
 | Random Baseline | 0.1610 | 0.1427 |
 | Majority Baseline | 0.3475 | 0.0860 |
 
+---
+
+## Model Comparison (Macro F1)
+
+<p align="center">
+  <img src="Results/final_results_chart.png" width="700"/>
+</p>
+
+<p align="center">
+  <em>Figure: Comparison of all models using Macro F1 score.</em>
+</p>
+
 Fine-tuned models win by a large margin. See `Report.md` for full analysis.
 
 ---
@@ -55,3 +67,8 @@ Fine-tuned models win by a large margin. See `Report.md` for full analysis.
 See `Code/README.md` for step-by-step instructions.
 
 **Requirements:** Google Colab (free tier with T4 GPU), Groq API key (free), Ollama installed locally.
+
+---
+## Contact
+Chaima Zaghouani  
+GitHub: [@Chaima-Zaghouani](https://github.com/Chaima-Zaghouani)
