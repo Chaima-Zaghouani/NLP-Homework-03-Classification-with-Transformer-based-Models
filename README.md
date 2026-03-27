@@ -2,7 +2,7 @@
 
 **Course:** NLP — Winter 2026  
 **Dataset:** [dair-ai/emotion](https://huggingface.co/datasets/dair-ai/emotion) (HuggingFace)  
-**Task:** Classify short English texts into one of 6 emotions: sadness, joy, love, anger, fear, surprise
+**Task:** Emotion classification (Classify short English texts into one of 6 emotions: sadness, joy, love, anger, fear, surprise)
 
 ---
 
