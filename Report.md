@@ -1,4 +1,6 @@
-# NLP Homework 3 Report — Emotion Classification
+# NLP Homework 03 Classification-with-Transformer-based-Models
+
+# Report — Emotion Classification Task (My Choice)
 
 **Course:** NLP Winter 2026 
 
