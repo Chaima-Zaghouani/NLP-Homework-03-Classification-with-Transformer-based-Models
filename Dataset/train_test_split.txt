@@ -1,0 +1,21 @@
+Class Distribution — dair-ai/emotion
+======================================
+
+Label       Train Count   Train %   Test Count   Test %
+---------   -----------   -------   ----------   ------
+sadness         4,666       29.2%         581     29.0%
+joy             5,362       33.5%         695     34.8%
+love            1,304        8.2%         159      8.0%
+anger           2,159       13.5%         275     13.8%
+fear            1,937       12.1%         224     11.2%
+surprise          572        3.6%          66      3.3%
+---------   -----------   -------   ----------   ------
+TOTAL          16,000      100.0%       2,000    100.0%
+
+Notes:
+- The dataset is imbalanced. "joy" is the most common class (33.5% of training data).
+- "surprise" is the rarest class (only 3.6% of training data).
+- The class distribution is consistent between train and test splits.
+- The majority-class baseline always predicts "joy" and gets 34.8% accuracy on the test set.
+- This imbalance makes macro-averaged F1 a better metric than accuracy alone,
+  because it treats all classes equally regardless of how frequent they are.
