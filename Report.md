@@ -105,18 +105,17 @@ I also trained a Naive Bayes variant as an extra comparison.
 
 | Model | Accuracy | Macro F1 |
 |-------|----------|----------|
-| RoBERTa + LoRA | 0.9215 | 0.8760 |
-| DistilBERT + LoRA | 0.9155 | 0.8712 |
-| BOW: TF-IDF + Logistic Regression | 0.8305 | 0.7255 |
-| BOW: TF-IDF + Naive Bayes | 0.7595 | 0.6259 |
-| Zero-shot: Groq (Llama-3.1-8B) | 0.5665 | 0.4706 |
-| Zero-shot: Ollama (Llama-3.2-3B) | — | — |
+| Fine-tuned: RoBERTa + LoRA | 0.9215 | 0.8760 |
+| Fine-tuned: DistilBERT + LoRA | 0.9180 | 0.8735 |
+| BOW: TF-IDF + LogReg | 0.8305 | 0.7255 |
+| Zero-shot: Groq (Llama-3.1-8B) | 0.5670 | 0.4709 |
+| Zero-shot: Ollama (Llama-3.2-3B) | 0.4585 | 0.4198|
 | Random Baseline | 0.1610 | 0.1427 |
 | Majority Baseline | 0.3475 | 0.0860 |
 
 **Analysis:**
 
-Fine-tuned models clearly performed best. RoBERTa reached 92.2% accuracy and 0.876 macro F1, with DistilBERT close behind at 0.871. The gap between these and the BOW baseline (0.726 F1) shows that contextual representations from transformers capture things that simple word frequency counts miss — things like word order, negation, and context.
+Fine-tuned models clearly performed best. RoBERTa reached 92.2% accuracy and 0.876 macro F1, with DistilBERT close behind at 0.874. The gap between these and the BOW baseline (0.726 F1) shows that contextual representations from transformers capture things that simple word frequency counts miss — things like word order, negation, and context.
 
 The BOW baseline still did surprisingly well at 0.726 macro F1, beating zero-shot LLMs by a significant margin. This is interesting because zero-shot LLMs are much larger and more capable in general, but they have no task-specific training. The TF-IDF model was directly optimized on 16,000 labeled examples, which clearly gives it an edge.
 
@@ -124,7 +123,7 @@ Zero-shot Groq (Llama-3.1-8B) only reached 0.47 macro F1. Looking at the per-cla
 
 **Which approach would I recommend?**
 
-For this specific task, I would recommend fine-tuned DistilBERT with LoRA. RoBERTa performs slightly better, but DistilBERT is 60% faster and the performance difference is small (0.871 vs 0.876 F1). If you need to deploy this in production, DistilBERT is much cheaper to run.
+For this specific task, I would recommend fine-tuned DistilBERT with LoRA. RoBERTa performs slightly better, but DistilBERT is 60% faster and the performance difference is small (0.874 vs 0.876 F1). If you need to deploy this in production, DistilBERT is much cheaper to run.
 
 **Tradeoffs to consider:**
 
