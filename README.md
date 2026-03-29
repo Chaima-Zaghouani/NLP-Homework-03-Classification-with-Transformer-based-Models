@@ -26,6 +26,7 @@ This project compares multiple approaches to text classification:
 ├── Report.md                          ← full written report (7 sections)
 ├── Code/
 │   ├── HW03_Classification_with_Transformer_based_Models.ipynb  ← main Colab notebook (all steps)
+|   ├── hw03_ollama_local.py           ← Ollama Local Script
 │   └── README.md                      ← instructions to run the code
 ├── Results/
 │   ├── Figures/
@@ -52,11 +53,11 @@ This project compares multiple approaches to text classification:
 
 | Model                            | Accuracy | Macro F1 |
 | -------------------------------- | -------- | -------- |
-| RoBERTa + LoRA                   | 0.9215   | 0.8760   |
-| DistilBERT + LoRA                | 0.9155   | 0.8712   |
+| Fine-tuned: RoBERTa + LoRA       | 0.9215   | 0.8760   |
+| Fine-tuned: DistilBERT + LoRA    | 0.9180   | 0.8735   |
 | BOW: TF-IDF + LogReg             | 0.8305   | 0.7255   |
-| Zero-shot: Groq (Llama-3.1-8B)   | 0.5665   | 0.4706   |
-| Zero-shot: Ollama (Llama-3.2-3B) | —        | —        |
+| Zero-shot: Groq (Llama-3.1-8B)   | 0.5670   | 0.4709   |
+| Zero-shot: Ollama (Llama-3.2-3B) | 0.4585   | 0.4198   |
 | Random Baseline                  | 0.1610   | 0.1427   |
 | Majority Baseline                | 0.3475   | 0.0860   |
 
