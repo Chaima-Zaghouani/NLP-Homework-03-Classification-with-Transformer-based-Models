@@ -47,7 +47,7 @@ The Ollama part is handled separately — see Part 2 below.
 
 No GPU needed. Runs in under 30 seconds.
 
-Trains TF-IDF + Logistic Regression on the training split and evaluates on the test split. Also includes a Naive Bayes variant for extra comparison.
+Trains TF-IDF + Logistic Regression on the training split and evaluates on the test split.
 
 ### Section 5 — Final Results Table
 
@@ -109,8 +109,7 @@ predictions/
 ├── roberta_lora.json
 ├── groq_zeroshot.json
 ├── ollama_zeroshot_local.json
-├── bow_logreg.json
-└── bow_naivebayes.json
+└── bow_logreg.json
 ```
 
 Each file follows this format:
