@@ -26,14 +26,13 @@ This project compares multiple approaches to text classification:
 ├── Report.md                          ← full written report (7 sections)
 ├── Code/
 │   ├── HW03_Classification_with_Transformer_based_Models.ipynb  ← main Colab notebook (all steps)
-|   ├── hw03_ollama_local.py           ← Ollama Local Script
+│   ├── hw03_ollama_local.py           ← Ollama Local Script
 │   └── README.md                      ← instructions to run the code
 ├── Results/
 │   ├── Figures/
 │   │   └── final_results_chart.png    ← bar chart comparing all models
 │   ├── Predictions/
 │   │   ├── bow_logreg.json
-│   │   ├── bow_naivebayes.json
 │   │   ├── distilbert_lora.json
 │   │   ├── groq_zeroshot.json
 │   │   ├── majority_baseline.json
