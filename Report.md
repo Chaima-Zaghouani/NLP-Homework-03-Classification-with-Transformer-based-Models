@@ -93,7 +93,6 @@ Since LLMs return free text, I wrote a parser that lowercases the output, remove
 **BOW Baseline — TF-IDF + Logistic Regression** 
 I used scikit-learn's TfidfVectorizer with unigrams and bigrams (up to 50,000 features) combined with Logistic Regression (L2 regularization, C=1.0). The model is trained on the training split and evaluated on the test split. No neural networks, attention, or recurrence are involved.
 
-I also trained a Naive Bayes variant as an extra comparison.
 
 **Heuristic baselines:**
 - *Majority class*: always predicts "joy" (the most frequent training class). Gets 34.8% accuracy but near-zero macro F1 since it ignores all other classes.
