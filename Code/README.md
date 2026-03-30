@@ -55,6 +55,8 @@ Loads all the saved JSON prediction files and computes accuracy and macro F1 for
 
 Make sure you have run Part 2 (Ollama) and copied `ollama_zeroshot_local.json` to your `predictions/` folder before running this section, otherwise the Ollama row will be missing from the table.
 
+All results in the final table are computed from saved JSON prediction files to ensure reproducibility.
+
 ---
 
 ## Part 2 — Ollama Local Script
