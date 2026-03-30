@@ -64,7 +64,7 @@ I tested two generative LLMs without any training on the emotion task.
 Groq offers a free API with fast inference. I used the `llama-3.1-8b-instant` model, which is Meta's Llama 3.1 with 8 billion parameters.
 
 **Local model — Ollama (Llama-3.2-3B)** 
-I ran Llama 3.2 (3 billion parameters, quantized to 4-bit) locally on my laptop using Ollama. Since the model runs locally and Colab cannot access localhost directly, I used ngrok to create a tunnel from my laptop to Colab.
+I ran Llama 3.2 (3 billion parameters, quantized to 4-bit) locally on my laptop using Ollama. Since the model runs locally and Colab cannot access localhost directly, I initially attempted to use ngrok to create a tunnel from my laptop to Colab. However, this approach was unstable for long runs. Therefore, the final evaluation was performed locally using a standalone Python script, which was more reliable.
 
 **Prompt engineering:** 
 I used the same prompt for both models:
