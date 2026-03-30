@@ -4,5 +4,5 @@ rank,model,accuracy,macro_f1
 3,TF-IDF + Logistic Regression,0.831,0.726
 4,Groq Llama-3.1-8B (zero-shot),0.567,0.471
 5,Ollama Llama-3.2-3B (zero-shot),0.459,0.42
-5,Random baseline,0.161,0.143
-6,Majority baseline,0.348,0.086
+6,Random baseline,0.161,0.143
+7,Majority baseline,0.348,0.086
