@@ -108,7 +108,7 @@ I used scikit-learn's TfidfVectorizer with unigrams and bigrams (up to 50,000 fe
 | Fine-tuned: DistilBERT + LoRA | 0.9180 | 0.8735 |
 | BOW: TF-IDF + LogReg | 0.8305 | 0.7255 |
 | Zero-shot: Groq (Llama-3.1-8B) | 0.5670 | 0.4709 |
-| Zero-shot: Ollama (Llama-3.2-3B) | 0.4585 | 0.4198|
+| Zero-shot: Ollama (Llama-3.2-3B) | 0.4585 | 0.4198 |
 | Random Baseline | 0.1610 | 0.1427 |
 | Majority Baseline | 0.3475 | 0.0860 |
 
